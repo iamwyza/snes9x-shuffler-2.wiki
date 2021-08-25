@@ -1,7 +1,7 @@
 ## INSTRUCTIONS: (for solo-z3r-multi only)
-0. [Download](https://github.com/iamwyza/snes9x-rr/releases/tag/1.61) - This version is just like 1.60, except it contains a few more LUA methods necessary for this shuffler to work.
+0. [Download SNES9x-rr 1.61](https://github.com/iamwyza/snes9x-rr/releases/tag/1.61) - This version is just like 1.60, except it contains a few more LUA methods necessary for this shuffler to work.
 
-1. [Download](https://github.com/iamwyza/snes9x-shuffler-2/archive/refs/heads/main.zip) 
+1. [Download Shuffler Code](https://github.com/iamwyza/snes9x-shuffler-2/archive/refs/heads/main.zip) 
 and unpack the `snes9x-shuffler-2` folder into any directory. If you already have a previous version of the shuffler installed, it is better to just delete it and reinstall from scratch.  Create a folder called "games" within that directory. Within that, create a folder called .savestates.
 
 2. Generate the multiworld roms. Copy them into the `games/` folder. Any rom added to this folder will be part of the shuffler rotation. More files can be added later, and files can be removed as well if needed (but this should not be necessary). Files should be put directly into the `games/` folder, not into subfolders. 
