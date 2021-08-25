@@ -3,18 +3,23 @@
 
 1. [Download Shuffler Code](https://github.com/iamwyza/snes9x-shuffler-2/archive/refs/heads/main.zip) 
 and unpack the `snes9x-shuffler-2` folder into any directory. If you already have a previous version of the shuffler installed, it is better to just delete it and reinstall from scratch.  Create a folder called "games" within that directory. Within that, create a folder called .savestates.
+
 ![Example Folder Unzip](https://raw.githubusercontent.com/iamwyza/snes9x-shuffler-2/assets/images/InitialFolderExample.png)
 
 2. Generate the multiworld roms. Copy them into the `games/` folder. Any rom added to this folder will be part of the shuffler rotation. More files can be added later, and files can be removed as well if needed (but this should not be necessary). Files should be put directly into the `games/` folder, not into subfolders. 
+
 ![Games Example](https://github.com/iamwyza/snes9x-shuffler-2/blob/assets/images/GamesFolder.png?raw=true)
 
 3. Inside the snes9x-shuffler-2/shuffler-src/ folder.  Copy the config.base.lua and name it config.lua.  Open up the file in your favorite text editor (like notepad).  You can set the values for min_swap, max_swap, auto_shuffle, and swapbutton.  Save the file.
+
 ![Config Folder Example](https://raw.githubusercontent.com/iamwyza/snes9x-shuffler-2/assets/images/ConfigFolder.png)
 
 4. Open up SNES9x.  In the Menu go to Emulation->Directory->Saves and set it to the games/.savestates folder from step 1.
+
 ![Emulation Settings Example](https://raw.githubusercontent.com/iamwyza/snes9x-shuffler-2/assets/images/EmulationSettings.png)
 
 5. In SNES9x go to File->LUA Scripting->New LUA Script Window.  Click browse, and select the shuffler.lua file in the snes9x-shuffler-2 directory you created in step 1.
+
 ![Lua Window Example](https://raw.githubusercontent.com/iamwyza/snes9x-shuffler-2/assets/images/LuaSettings.png)
 
 6. Assuming all is well, the first game should get loaded and you will be able to start playing immediately.
