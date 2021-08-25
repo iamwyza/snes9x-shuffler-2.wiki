@@ -10,7 +10,7 @@ and unpack the `snes9x-shuffler-2` folder into any directory. If you already hav
 
 ![Games Example](https://github.com/iamwyza/snes9x-shuffler-2/blob/assets/images/GamesFolder.png?raw=true)
 
-3. Inside the snes9x-shuffler-2/shuffler-src/ folder.  Copy the config.base.lua and name it config.lua.  Open up the file in your favorite text editor (like notepad).  You can set the values for min_swap, max_swap, auto_shuffle, and swapbutton.  Save the file.
+3. Inside the snes9x-shuffler-2/shuffler-src/ folder.  Copy the config.base.lua and name it config.lua.  Open up the file in your favorite text editor (like notepad).  You can set the values for min_swap, max_swap, auto_shuffle, and swapbutton.  Save the file. (See below for the settings)
 
 ![Config Folder Example](https://raw.githubusercontent.com/iamwyza/snes9x-shuffler-2/assets/images/ConfigFolder.png)
 
